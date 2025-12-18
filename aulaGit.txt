@@ -1,0 +1,39 @@
+aula git 
+
+comandos básicos:
+
+ls (git bash) - lista de arquivos / dir (git)
+cd nome - troca de pastas
+mkdir - criação de pastas
+
+git init - inicia/cria o repositório
+echo "Hello World!" > hello.text - cria um arquivo do tipo texto, colocamos um " hello world"
+
+git status - vê como está a situação do repositório
+
+git add - adiciona as alterações para a staging area
+add . - adiciona todos os arquivos
+add hello.text - adiciona o arquivo escolhido
+
+git rm --cached <helo.text> - remove o arquivo escolhido da staging area
+
+git commit - um comentário claro e objetivo para a descrição das alterações 
+
+git log - consegue acessar os commits, mostrando quem fez, quando foi e o conteudo.
+
+git log -p -2 - mostra os dois ultimos commits
+
+
+branches:
+
+git branch - mostra a branch q voce ta
+git branch -d nova-funcionalidade - deleta uma branch
+git branch nova-funcionalidade - cria uma branch
+git checkout -b nova-funcionalidade - 
+git checkout nova-funcionalidade - entra na branch
+git checkout main
+git merge nova-funcionalidade
+
+git restore nova-funcionalidade - remove as alterações que não foram adicionadas
+
+
